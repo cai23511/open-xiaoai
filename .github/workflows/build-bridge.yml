@@ -27,6 +27,8 @@ jobs:
           file: examples/xiaozhi/Dockerfile
           platforms: linux/amd64
           push: true
+          provenance: false
+          sbom: false
           tags: ${{ secrets.ALIYUN_REGISTRY }}/${{ secrets.ALIYUN_NAME_SPACE }}/xiaoai-bridge:20261209
           cache-from: type=gha
           cache-to: type=gha,mode=max
